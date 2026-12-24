@@ -9,7 +9,7 @@ const REFRESH_MS = 20 * 60 * 1000;     // jak často se zprávy stahují
 const MAX_AGE_MS = 48 * 3600 * 1000;   // zprávy starší než 48 h se zahodí
 const MAX_ITEMS = 15;                  // max. zpráv na kraj
 
-const CRIME = '(police OR crime OR murder OR robbery OR theft OR arrest OR fraud OR accident)';
+const CRIME = '(Greenland OR Nuuk OR police OR crime)';
 const REGIONS={GL:{name:"Grónsko",q:"Nuuk Greenland"},NU:{name:"Nuuk",q:"Nuuk"},SI:{name:"Sisimiut",q:"Sisimiut"},IL:{name:"Ilulissat",q:"Ilulissat"},QA:{name:"Qaqortoq",q:"Qaqortoq"}};
 
 const cache = { updatedAt: null, states: {} };
